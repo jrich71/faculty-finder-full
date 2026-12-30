@@ -67,7 +67,7 @@ def tracing():
         print("Phoenix isn't running, so this run won't be traced.")
         return
     from phoenix.otel import register
-    register(project_name="faculty-finder", endpoint="http://localhost:6006/v1/traces",
+    register(project_name="faculty-finder-full", endpoint="http://localhost:6006/v1/traces",
              auto_instrument=True, verbose=False)
     print("Tracing to Phoenix: http://localhost:6006")
 
