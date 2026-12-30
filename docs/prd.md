@@ -114,6 +114,11 @@ specific call.
 - Contacting people, or writing proposals
 - A web interface or deployment (capstone)
 
+## Planned for v2.0
+- **Acronyms and full names:** treat them as the same term when searching bios and other free text, such as "TB" and
+  "tuberculosis", or "HIV" and "human immunodeficiency virus". Interests are not affected: they come from a fixed list
+  of 45 terms, with one term for each topic.
+
 ## Known limits
 - The profile data has short, cut-off bios and no grants or publications. Full profiles are saved for
   only about 8 people, and those people will tend to score higher.

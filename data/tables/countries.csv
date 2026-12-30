@@ -1,922 +1,922 @@
 person_id,place,kind,link
-1,Brazil,country,works in
-1,Peru,country,works in
-1,South Africa,country,works in
-3,Uganda,country,works in
-4,Sub-Saharan Africa,region,works in
-4,China,country,works in
-4,Ethiopia,country,works in
-4,India,country,works in
-4,Indonesia,country,works in
-4,Kenya,country,works in
-4,Mexico,country,works in
-4,Nepal,country,works in
-4,Tanzania,country,works in
-4,Uganda,country,works in
-5,Tanzania,country,works in
-5,Sub-Saharan Africa,region,works in
-7,United States,country,works in
-8,Uganda,country,works in
-9,India,country,works in
-11,Uganda,country,works in
-12,Malawi,country,works in
-12,Tanzania,country,works in
-12,United States,country,works in
-13,South Asia,region,works in
-13,Sub-Saharan Africa,region,works in
-14,Ethiopia,country,works in
-14,Syria,country,works in
-16,Mexico,country,works in
-17,Latin America and the Caribbean,region,works in
-17,Sub-Saharan Africa,region,works in
-17,South Africa,country,works in
-17,Brazil,country,works in
-17,Mozambique,country,works in
-17,Cote d'Ivoire,country,works in
-17,Dominican Republic,country,works in
-17,Tanzania,country,works in
-17,Kenya,country,works in
-18,Switzerland,country,works in
-18,United States,country,works in
-20,Nepal,country,works in
-20,India,country,works in
-20,Mexico,country,works in
-20,Rural United States,region,works in
-21,Tanzania,country,works in
-24,Uganda,country,works in
-24,South Africa,country,works in
-24,Zambia,country,works in
-24,Nigeria,country,works in
-24,Namibia,country,works in
-24,Burkina Faso,country,works in
-24,Swaziland,country,works in
-24,Tanzania,country,works in
-27,China,country,works in
-27,Peru,country,works in
-29,China,country,works in
-29,Kenya,country,works in
-30,Botswana,country,works in
-30,Brazil,country,works in
-30,China,country,works in
-30,Haiti,country,works in
-30,India,country,works in
-30,Cote d'Ivoire,country,works in
-30,Kenya,country,works in
-30,Malawi,country,works in
-30,South Africa,country,works in
-30,Zimbabwe,country,works in
-32,Zimbabwe,country,works in
-32,Uganda,country,works in
-32,United States,country,works in
-33,United States,country,works in
-37,India,country,works in
-38,Latin America and the Caribbean,region,works in
-38,Sub-Saharan Africa,region,works in
-38,California,region,works in
-38,Rural United States,region,works in
-38,East Asia,region,works in
-39,South Africa,country,works in
-39,Kenya,country,works in
-40,Liberia,country,works in
-40,Uganda,country,works in
-40,United States,country,works in
-41,Sub-Saharan Africa,region,works in
-43,United States,country,works in
-44,Brazil,country,works in
-44,Ethiopia,country,works in
-44,Zambia,country,works in
-44,California,region,works in
-45,Panama,country,works in
-45,Philippines,country,works in
-45,Tanzania,country,works in
-45,Zimbabwe,country,works in
-46,Uganda,country,works in
-47,Ghana,country,works in
-47,Kenya,country,works in
-48,Tanzania,country,works in
-48,Uganda,country,works in
-49,Sub-Saharan Africa,region,works in
-49,Tanzania,country,works in
-50,Nepal,country,works in
-50,Tanzania,country,works in
-50,United States,country,works in
-51,Mozambique,country,works in
-51,Tanzania,country,works in
-52,Kenya,country,works in
-53,Zambia,country,works in
-53,Swaziland,country,works in
-55,Japan,country,works in
-56,Mexico,country,works in
-57,Madagascar,country,works in
-58,Mozambique,country,works in
-58,Tanzania,country,works in
-58,Zambia,country,works in
-58,Zimbabwe,country,works in
-59,Latin America and the Caribbean,region,works in
-59,Middle East and North Africa,region,works in
-59,Sub-Saharan Africa,region,works in
-59,Vietnam,country,works in
-59,Uzbekistan,country,works in
-59,Zimbabwe,country,works in
-59,Ukraine,country,works in
-59,Western Pacific,region,works in
-59,United States,country,works in
-59,Syria,country,works in
-60,Mexico,country,works in
-60,Uganda,country,works in
-62,Sub-Saharan Africa,region,works in
-64,Brazil,country,works in
-64,China,country,works in
-64,"Congo, Democratic Republic of the",country,works in
-64,"Congo, Republic of the",country,works in
-64,Ghana,country,works in
-64,India,country,works in
-64,Kenya,country,works in
-64,Nepal,country,works in
-64,Uganda,country,works in
-64,United States,country,works in
-65,Afghanistan,country,works in
-69,China,country,works in
-69,Nepal,country,works in
-69,Uganda,country,works in
-69,United States,country,works in
-70,Ethiopia,country,works in
-70,India,country,works in
-72,Mexico,country,works in
-73,Uganda,country,works in
-73,Bulgaria,country,works in
-73,China,country,works in
-73,India,country,works in
-73,Iran,country,works in
-73,Sub-Saharan Africa,region,works in
-73,Turkey,country,works in
-73,Vietnam,country,works in
-73,Cote d'Ivoire,country,works in
-73,Madagascar,country,works in
-78,Zimbabwe,country,works in
-78,Uganda,country,works in
-78,Kenya,country,works in
-78,Latin America and the Caribbean,region,works in
-78,United States,country,works in
-78,Virgin Islands,country,works in
-79,Mexico,country,works in
-79,United States,country,works in
-79,California,region,works in
-79,Europe and Central Asia,region,works in
-79,Guatemala,country,works in
-81,Marshall Islands,country,works in
-81,Uganda,country,works in
-81,United States,country,works in
-81,Vietnam,country,works in
-82,India,country,works in
-82,Ghana,country,works in
-82,Kenya,country,works in
-82,Mexico,country,works in
-82,Philippines,country,works in
-82,South Africa,country,works in
-82,Uganda,country,works in
-82,Zambia,country,works in
-84,Nepal,country,works in
-84,Uganda,country,works in
-85,Zimbabwe,country,works in
-86,Tanzania,country,works in
-87,Iran,country,works in
-88,Thailand,country,works in
-88,Argentina,country,works in
-88,Brazil,country,works in
-88,Cambodia,country,works in
-88,Cuba,country,works in
-88,Dominican Republic,country,works in
-88,Greece,country,works in
-88,Turkey,country,works in
-88,South Africa,country,works in
-92,Sub-Saharan Africa,region,works in
-92,Botswana,country,works in
-92,Namibia,country,works in
-92,Tanzania,country,works in
-93,South Asia,region,works in
-93,China,country,works in
-93,Europe and Central Asia,region,works in
-93,Latin America and the Caribbean,region,works in
-93,Western Pacific,region,works in
-95,California,region,works in
-96,United States,country,works in
-97,United States,country,works in
-97,Sub-Saharan Africa,region,works in
-97,Botswana,country,works in
-97,California,region,works in
-98,Ethiopia,country,works in
-98,India,country,works in
-98,Kenya,country,works in
-98,Malawi,country,works in
-98,Mexico,country,works in
-98,Nigeria,country,works in
-98,Uganda,country,works in
-100,Bangladesh,country,works in
-100,Bhutan,country,works in
-100,India,country,works in
-100,Malawi,country,works in
-100,Nepal,country,works in
-100,South Africa,country,works in
-100,Uganda,country,works in
-103,Latin America and the Caribbean,region,works in
-103,Argentina,country,works in
-103,Bolivia,country,works in
-103,Brazil,country,works in
-103,Chile,country,works in
-103,Colombia,country,works in
-103,Costa Rica,country,works in
-103,Mexico,country,works in
-103,Uruguay,country,works in
-103,Venezuela,country,works in
-104,Mozambique,country,works in
-104,United States,country,works in
-106,Japan,country,works in
-108,India,country,works in
-108,Nepal,country,works in
-110,United States,country,works in
-111,California,region,works in
-111,Latin America and the Caribbean,region,works in
-111,Rural United States,region,works in
-113,Honduras,country,works in
-115,Uganda,country,works in
-115,Jamaica,country,works in
-118,Peru,country,works in
-119,Malawi,country,works in
-119,Uganda,country,works in
-119,United States,country,works in
-120,Mexico,country,works in
-121,Argentina,country,works in
-121,Mexico,country,works in
-121,United States,country,works in
-122,Argentina,country,works in
-122,Brazil,country,works in
-122,China,country,works in
-122,France,country,works in
-122,Honduras,country,works in
-122,Mexico,country,works in
-122,South Africa,country,works in
-122,United States,country,works in
-123,Mexico,country,works in
-126,Ethiopia,country,works in
-132,Kenya,country,works in
-132,Mozambique,country,works in
-132,Tanzania,country,works in
-132,Uganda,country,works in
-132,United States,country,works in
-133,United States,country,works in
-134,United States,country,works in
-134,Mexico,country,works in
-134,Angola,country,works in
-134,Israel,country,works in
-134,Singapore,country,works in
-135,Rwanda,country,works in
-135,Uganda,country,works in
-135,Kenya,country,works in
-135,India,country,works in
-135,Guatemala,country,works in
-135,Rural United States,region,works in
-135,Nepal,country,works in
-135,Indonesia,country,works in
-135,Malawi,country,works in
-135,Madagascar,country,works in
-136,Uganda,country,works in
-136,Tanzania,country,works in
-137,East Asia,region,works in
-137,Europe and Central Asia,region,works in
-137,Latin America and the Caribbean,region,works in
-137,Middle East and North Africa,region,works in
-137,South Asia,region,works in
-137,Western Pacific,region,works in
-137,Sub-Saharan Africa,region,works in
-137,California,region,works in
-137,United States,country,works in
-137,United Kingdom,country,works in
-140,California,region,works in
-140,Sub-Saharan Africa,region,works in
-140,South Asia,region,works in
-140,Mali,country,works in
-140,Tanzania,country,works in
-140,Zambia,country,works in
-140,Burma,country,works in
-140,Cambodia,country,works in
-143,Brazil,country,works in
-143,China,country,works in
-143,Namibia,country,works in
-144,Latin America and the Caribbean,region,works in
-144,Sub-Saharan Africa,region,works in
-144,Brazil,country,works in
-144,China,country,works in
-144,Thailand,country,works in
-144,India,country,works in
-144,Uganda,country,works in
-144,Tanzania,country,works in
-144,United States,country,works in
-145,Argentina,country,works in
-145,Mexico,country,works in
-145,United States,country,works in
-146,United States,country,works in
-146,Europe and Central Asia,region,works in
-146,Latin America and the Caribbean,region,works in
-146,Middle East and North Africa,region,works in
-146,Sub-Saharan Africa,region,works in
-146,South Asia,region,works in
-147,Latin America and the Caribbean,region,works in
-147,Middle East and North Africa,region,works in
-147,Sub-Saharan Africa,region,works in
-147,South Asia,region,works in
-147,Tanzania,country,works in
-147,Uganda,country,works in
-147,Vietnam,country,works in
-147,China,country,works in
-147,India,country,works in
-147,Malawi,country,works in
-148,South Africa,country,works in
-148,Peru,country,works in
-150,Sub-Saharan Africa,region,works in
-153,Brazil,country,works in
-156,Uganda,country,works in
-156,Tanzania,country,works in
-156,Sub-Saharan Africa,region,works in
-160,California,region,works in
-160,United States,country,works in
-163,Uganda,country,works in
-163,Brazil,country,works in
-164,Peru,country,works in
-165,California,region,works in
-165,Latin America and the Caribbean,region,works in
-166,Malawi,country,works in
-167,Uganda,country,works in
-167,Sub-Saharan Africa,region,works in
-168,Tanzania,country,works in
-168,United States,country,works in
-169,Vietnam,country,works in
-170,California,region,works in
-171,Guatemala,country,works in
-171,India,country,works in
-171,Peru,country,works in
-171,Rwanda,country,works in
-172,Sub-Saharan Africa,region,works in
-173,India,country,works in
-173,United States,country,works in
-173,California,region,works in
-174,Laos,country,works in
-174,Ghana,country,works in
-174,Haiti,country,works in
-177,Ecuador,country,works in
-178,Australia,country,works in
-178,Jamaica,country,works in
-178,Mexico,country,works in
-178,Namibia,country,works in
-178,Tanzania,country,works in
-178,United States,country,works in
-181,Uganda,country,works in
-181,Brazil,country,works in
-181,California,region,works in
-184,Iran,country,works in
-185,China,country,works in
-185,Nigeria,country,works in
-185,Uganda,country,works in
-186,Kenya,country,works in
-186,Uganda,country,works in
-187,Vietnam,country,works in
-187,South Asia,region,works in
-189,Japan,country,works in
-190,Bangladesh,country,works in
-190,Bolivia,country,works in
-190,Brazil,country,works in
-190,Cameroon,country,works in
-190,Japan,country,works in
-190,Malaysia,country,works in
-190,Nepal,country,works in
-190,Peru,country,works in
-190,United States,country,works in
-192,United States,country,works in
-193,Latin America and the Caribbean,region,works in
-193,Ethiopia,country,works in
-193,Kenya,country,works in
-193,Mexico,country,works in
-193,Rwanda,country,works in
-193,Tanzania,country,works in
-193,Uganda,country,works in
-193,Zimbabwe,country,works in
-194,Sweden,country,works in
-195,Latin America and the Caribbean,region,works in
-195,Sub-Saharan Africa,region,works in
-196,Afghanistan,country,works in
-196,Nigeria,country,works in
-196,Vietnam,country,works in
-197,Uganda,country,works in
-200,Jamaica,country,works in
-200,Ghana,country,works in
-200,Kenya,country,works in
-200,South Africa,country,works in
-203,Philippines,country,works in
-204,Uganda,country,works in
-205,California,region,works in
-206,Afghanistan,country,works in
-206,Ethiopia,country,works in
-206,Indonesia,country,works in
-206,Japan,country,works in
-206,Kenya,country,works in
-206,Liberia,country,works in
-206,Malawi,country,works in
-206,Namibia,country,works in
-206,Nigeria,country,works in
-206,Rwanda,country,works in
-207,Uganda,country,works in
-208,Indonesia,country,works in
-208,Mozambique,country,works in
-208,Tanzania,country,works in
-208,United States,country,works in
-209,Ecuador,country,works in
-209,Lesotho,country,works in
-211,Uganda,country,works in
-212,Rural United States,region,works in
-214,Malawi,country,works in
-214,United States,country,works in
-214,Zambia,country,works in
-215,Bolivia,country,works in
-215,California,region,works in
-215,Tanzania,country,works in
-215,Kenya,country,works in
-215,Rural United States,region,works in
-216,Sub-Saharan Africa,region,works in
-216,Kenya,country,works in
-216,Malawi,country,works in
-216,Mali,country,works in
-216,Nigeria,country,works in
-216,Philippines,country,works in
-216,Tanzania,country,works in
-216,Zimbabwe,country,works in
-216,Uganda,country,works in
-216,Zambia,country,works in
-216,Saudi Arabia,country,works in
-216,Ethiopia,country,works in
-216,California,region,works in
-217,Rwanda,country,works in
-217,Rural United States,region,works in
-217,Uganda,country,works in
-218,California,region,works in
-219,Brazil,country,works in
-219,China,country,works in
-219,Haiti,country,works in
-219,India,country,works in
-219,Indonesia,country,works in
-219,Kenya,country,works in
-219,Malawi,country,works in
-219,Peru,country,works in
-219,South Africa,country,works in
-219,Thailand,country,works in
-220,Vietnam,country,works in
-221,Guam,country,works in
-221,Mexico,country,works in
-221,Lesotho,country,works in
-222,Sub-Saharan Africa,region,works in
-222,East Asia,region,works in
-222,Europe and Central Asia,region,works in
-222,Middle East and North Africa,region,works in
-222,Latin America and the Caribbean,region,works in
-222,South Asia,region,works in
-222,Western Pacific,region,works in
-223,California,region,works in
-224,United States,country,works in
-226,Afghanistan,country,works in
-226,Iran,country,works in
-226,Spain,country,works in
-228,China,country,works in
-228,Indonesia,country,works in
-228,Namibia,country,works in
-228,Swaziland,country,works in
-228,Tanzania,country,works in
-228,Thailand,country,works in
-229,Palau,country,works in
-229,Burundi,country,works in
-233,Tanzania,country,works in
-234,Peru,country,works in
-235,Botswana,country,works in
-235,Uganda,country,works in
-235,Sub-Saharan Africa,region,works in
-237,Argentina,country,works in
-237,Ecuador,country,works in
-239,Uganda,country,works in
-242,Mali,country,works in
-242,Namibia,country,works in
-242,Rwanda,country,works in
-242,Thailand,country,works in
-242,United States,country,works in
-242,Vietnam,country,works in
-244,Uganda,country,works in
-245,Haiti,country,works in
-245,Kenya,country,works in
-245,Philippines,country,works in
-245,South Sudan,country,works in
-245,Thailand,country,works in
-245,Uganda,country,works in
-247,Bangladesh,country,works in
-247,Ecuador,country,works in
-247,Peru,country,works in
-247,Pakistan,country,works in
-247,Norway,country,works in
-247,United States,country,works in
-248,Guinea-Bissau,country,works in
-248,Indonesia,country,works in
-248,Nepal,country,works in
-248,Pakistan,country,works in
-248,Uganda,country,works in
-249,Brazil,country,works in
-249,China,country,works in
-249,South Africa,country,works in
-250,Northern Mariana Islands,country,works in
-250,Zimbabwe,country,works in
-250,Rural United States,region,works in
-253,Rwanda,country,works in
-254,Indonesia,country,works in
-255,Sub-Saharan Africa,region,works in
-255,Jamaica,country,works in
-256,Colombia,country,works in
-256,India,country,works in
-256,Nepal,country,works in
-256,South Africa,country,works in
-258,Mexico,country,works in
-259,Canada,country,works in
-259,United States,country,works in
-260,United States,country,works in
-261,Dominican Republic,country,works in
-261,Egypt,country,works in
-262,United States,country,works in
-263,East Asia,region,works in
-263,Europe and Central Asia,region,works in
-263,Latin America and the Caribbean,region,works in
-263,Middle East and North Africa,region,works in
-263,South Asia,region,works in
-263,Western Pacific,region,works in
-263,Sub-Saharan Africa,region,works in
-263,Afghanistan,country,works in
-263,United States,country,works in
-263,Japan,country,works in
-264,Bolivia,country,works in
-264,Ethiopia,country,works in
-264,India,country,works in
-264,Nicaragua,country,works in
-264,Peru,country,works in
-265,Uganda,country,works in
-266,Kenya,country,works in
-266,Uganda,country,works in
-266,Sub-Saharan Africa,region,works in
-266,South Africa,country,works in
-266,Tanzania,country,works in
-267,India,country,works in
-269,India,country,works in
-269,Ghana,country,works in
-270,Tanzania,country,works in
-270,Kenya,country,works in
-271,Guatemala,country,works in
-271,Peru,country,works in
-273,Zimbabwe,country,works in
-275,Bangladesh,country,works in
-275,Brazil,country,works in
-275,Nigeria,country,works in
-275,India,country,works in
-275,Malaysia,country,works in
-276,Brazil,country,works in
-277,Sub-Saharan Africa,region,works in
-280,Uganda,country,works in
-281,Guatemala,country,works in
-282,East Asia,region,works in
-282,Europe and Central Asia,region,works in
-282,Latin America and the Caribbean,region,works in
-282,Middle East and North Africa,region,works in
-282,South Asia,region,works in
-282,Western Pacific,region,works in
-282,Sub-Saharan Africa,region,works in
-283,California,region,works in
-283,Egypt,country,works in
-283,Ghana,country,works in
-283,Guinea,country,works in
-283,Kenya,country,works in
-283,Nigeria,country,works in
-283,Uganda,country,works in
-283,Zambia,country,works in
-283,Zimbabwe,country,works in
-283,India,country,works in
-284,Sub-Saharan Africa,region,works in
-284,Kenya,country,works in
-284,South Africa,country,works in
-284,Nigeria,country,works in
-284,Zambia,country,works in
-284,Mali,country,works in
-284,Tanzania,country,works in
-286,Uganda,country,works in
-286,Colombia,country,works in
-286,Zambia,country,works in
-287,Haiti,country,works in
-288,Uganda,country,works in
-290,Kenya,country,works in
-291,Kenya,country,works in
-291,Uganda,country,works in
-292,Mozambique,country,works in
-294,Uganda,country,works in
-294,Brazil,country,works in
-296,Rural United States,region,works in
-296,California,region,works in
-296,Sub-Saharan Africa,region,works in
-296,Uganda,country,works in
-297,United States,country,works in
-297,Mexico,country,works in
-298,United States,country,works in
-299,California,region,works in
-300,California,region,works in
-300,Uganda,country,works in
-301,United States,country,works in
-302,California,region,works in
-302,Rural United States,region,works in
-302,Latin America and the Caribbean,region,works in
-302,Sub-Saharan Africa,region,works in
-302,Nigeria,country,works in
-304,California,region,works in
-305,Latin America and the Caribbean,region,works in
-305,Kenya,country,works in
-305,Malawi,country,works in
-305,Mozambique,country,works in
-305,Namibia,country,works in
-305,Rwanda,country,works in
-305,Sub-Saharan Africa,region,works in
-305,Tanzania,country,works in
-305,Uganda,country,works in
-305,Vietnam,country,works in
-307,South Africa,country,works in
-309,Uganda,country,works in
-309,Kenya,country,works in
-310,Indonesia,country,works in
-312,Sub-Saharan Africa,region,works in
-312,Middle East and North Africa,region,works in
-312,Northern Mariana Islands,country,works in
-314,California,region,works in
-314,Latin America and the Caribbean,region,works in
-314,Sub-Saharan Africa,region,works in
-315,Albania,country,works in
-315,Kenya,country,works in
-315,Seychelles,country,works in
-315,South Sudan,country,works in
-315,Thailand,country,works in
-318,Mozambique,country,works in
-318,Zambia,country,works in
-319,California,region,works in
-319,Rural United States,region,works in
-320,Thailand,country,works in
-321,South Africa,country,works in
-321,Kenya,country,works in
-321,Afghanistan,country,works in
-322,California,region,works in
-323,Mexico,country,works in
-324,California,region,works in
-324,Uganda,country,works in
-324,Philippines,country,works in
-326,United States,country,works in
-326,Uganda,country,works in
-326,Kenya,country,works in
-326,Ghana,country,works in
-327,Cambodia,country,works in
-327,Haiti,country,works in
-327,Laos,country,works in
-327,Malawi,country,works in
-327,Namibia,country,works in
-327,Nigeria,country,works in
-327,Papua New Guinea,country,works in
-327,Thailand,country,works in
-327,Uganda,country,works in
-327,Vietnam,country,works in
-328,California,region,works in
-328,Latin America and the Caribbean,region,works in
-328,Sub-Saharan Africa,region,works in
-330,Ghana,country,works in
-330,Zambia,country,works in
-331,Trinidad and Tobago,country,works in
-332,Kenya,country,works in
-332,Tanzania,country,works in
-332,Zimbabwe,country,works in
-333,Israel,country,works in
-333,United States,country,works in
-335,Ethiopia,country,works in
-336,Czech Republic,country,works in
-336,Hungary,country,works in
-336,Romania,country,works in
-336,Slovakia,country,works in
-336,Slovenia,country,works in
-337,Tanzania,country,works in
-338,Nicaragua,country,works in
-338,Philippines,country,works in
-340,California,region,works in
-340,Japan,country,works in
-340,Thailand,country,works in
-340,Western Pacific,region,works in
-342,Tanzania,country,works in
-342,Sub-Saharan Africa,region,works in
-342,Malawi,country,works in
-342,Latin America and the Caribbean,region,works in
-343,Ecuador,country,works in
-343,Ethiopia,country,works in
-343,Guatemala,country,works in
-343,Mexico,country,works in
-343,Nepal,country,works in
-343,Nicaragua,country,works in
-343,Thailand,country,works in
-343,Vietnam,country,works in
-346,Guatemala,country,works in
-346,Latin America and the Caribbean,region,works in
-347,Brazil,country,works in
-351,Afghanistan,country,works in
-354,"Congo, Democratic Republic of the",country,works in
-354,Liberia,country,works in
-355,Nepal,country,works in
-355,Ethiopia,country,works in
-356,South Africa,country,works in
-356,Uganda,country,works in
-357,Tanzania,country,works in
-358,Peru,country,works in
-358,Uganda,country,works in
-358,United States,country,works in
-359,United States,country,works in
-360,Uganda,country,works in
-360,United States,country,works in
-360,Mexico,country,works in
-362,Cote d'Ivoire,country,works in
-362,Mali,country,works in
-362,Zambia,country,works in
-364,Uganda,country,works in
-364,Tanzania,country,works in
-364,Namibia,country,works in
-366,Botswana,country,works in
-366,China,country,works in
-366,Egypt,country,works in
-366,Indonesia,country,works in
-366,Kenya,country,works in
-366,Mozambique,country,works in
-366,Romania,country,works in
-366,Rwanda,country,works in
-366,South Africa,country,works in
-366,Zambia,country,works in
-368,Kenya,country,works in
-368,Uganda,country,works in
-368,Sub-Saharan Africa,region,works in
-369,Nigeria,country,works in
-369,Uganda,country,works in
-369,United States,country,works in
-369,Niger,country,works in
-369,California,region,works in
-369,Ghana,country,works in
-370,Sub-Saharan Africa,region,works in
-371,Zimbabwe,country,works in
-374,Kenya,country,works in
-375,South Asia,region,works in
-375,India,country,works in
-375,Ethiopia,country,works in
-375,Malawi,country,works in
-375,Mozambique,country,works in
-375,Tanzania,country,works in
-375,Burkina Faso,country,works in
-375,Cameroon,country,works in
-375,Rwanda,country,works in
-375,Uganda,country,works in
-376,Uganda,country,works in
-376,Sub-Saharan Africa,region,works in
-377,California,region,works in
-377,Sub-Saharan Africa,region,works in
-378,Brazil,country,works in
-381,Nicaragua,country,works in
-382,California,region,works in
-382,Sub-Saharan Africa,region,works in
-382,Ethiopia,country,works in
-382,Kenya,country,works in
-382,Uganda,country,works in
-382,Sierra Leone,country,works in
-382,Ghana,country,works in
-382,Guinea,country,works in
-383,Bangladesh,country,works in
-383,Egypt,country,works in
-383,Ethiopia,country,works in
-383,Ghana,country,works in
-383,India,country,works in
-383,Kenya,country,works in
-383,Mexico,country,works in
-383,Mozambique,country,works in
-383,Nepal,country,works in
-383,Pakistan,country,works in
-385,Botswana,country,works in
-387,Ethiopia,country,works in
-387,Kenya,country,works in
-387,United States,country,works in
-388,Vietnam,country,works in
-388,Brazil,country,works in
-388,China,country,works in
-388,Kenya,country,works in
-388,Peru,country,works in
-388,South Africa,country,works in
-388,Uganda,country,works in
-388,United States,country,works in
-389,Sierra Leone,country,works in
-390,Laos,country,works in
-390,Thailand,country,works in
-390,Vietnam,country,works in
-390,Zambia,country,works in
-391,Vietnam,country,works in
-391,California,region,works in
-392,South Africa,country,works in
-393,Ethiopia,country,works in
-393,Sub-Saharan Africa,region,works in
-393,California,region,works in
-393,Liberia,country,works in
-393,India,country,works in
-394,Tanzania,country,works in
-394,Sub-Saharan Africa,region,works in
-395,Sub-Saharan Africa,region,works in
-395,Tanzania,country,works in
-395,Uganda,country,works in
-396,Sub-Saharan Africa,region,works in
-396,East Asia,region,works in
-396,Europe and Central Asia,region,works in
-396,Middle East and North Africa,region,works in
-396,Latin America and the Caribbean,region,works in
-396,South Asia,region,works in
-398,Sub-Saharan Africa,region,works in
-401,Egypt,country,works in
-401,Ethiopia,country,works in
-401,"Gambia, The",country,works in
-401,India,country,works in
-401,Niger,country,works in
-401,Tanzania,country,works in
-401,United Kingdom,country,works in
-401,United States,country,works in
-402,China,country,works in
-403,California,region,works in
-405,Uganda,country,works in
-406,Mozambique,country,works in
-410,Australia,country,works in
-410,Ethiopia,country,works in
-410,India,country,works in
-410,Mexico,country,works in
-410,Seychelles,country,works in
-410,United Kingdom,country,works in
-410,United States,country,works in
-411,India,country,works in
-411,Rwanda,country,works in
-411,Vietnam,country,works in
-414,Rwanda,country,works in
-416,United States,country,works in
-417,Guyana,country,works in
-418,Uganda,country,works in
-421,United States,country,works in
-422,Uganda,country,works in
-423,Sub-Saharan Africa,region,works in
-423,Ghana,country,works in
-423,Zambia,country,works in
-423,India,country,works in
-423,Kenya,country,works in
-423,South Asia,region,works in
-423,Latin America and the Caribbean,region,works in
-424,Rural United States,region,works in
-424,California,region,works in
-424,India,country,works in
-426,Uganda,country,works in
-427,United States,country,works in
-428,Guatemala,country,works in
-429,Uganda,country,works in
-429,Kenya,country,works in
-429,Burkina Faso,country,works in
-429,South Africa,country,works in
-429,India,country,works in
-429,United Kingdom,country,works in
-429,"Gambia, The",country,works in
-430,Burkina Faso,country,works in
-430,Niger,country,works in
-432,Mozambique,country,works in
-432,Kenya,country,works in
-434,California,region,works in
-434,Nepal,country,works in
-435,Latin America and the Caribbean,region,works in
-435,United States,country,works in
-435,South Asia,region,works in
-436,Uganda,country,works in
-437,Australia,country,works in
-437,South Asia,region,works in
-437,Brazil,country,works in
-437,Burkina Faso,country,works in
-437,India,country,works in
-437,Kenya,country,works in
-437,Sub-Saharan Africa,region,works in
-437,Uganda,country,works in
-437,United States,country,works in
-437,Senegal,country,works in
-438,India,country,works in
-439,Thailand,country,works in
-439,Vietnam,country,works in
-440,Tanzania,country,works in
-441,California,region,works in
-443,Tanzania,country,works in
-443,Sub-Saharan Africa,region,works in
-445,Brazil,country,works in
-445,Haiti,country,works in
+1,Brazil,country,has worked in
+1,Peru,country,has worked in
+1,South Africa,country,has worked in
+3,Uganda,country,has worked in
+4,Sub-Saharan Africa,region,has worked in
+4,China,country,has worked in
+4,Ethiopia,country,has worked in
+4,India,country,has worked in
+4,Indonesia,country,has worked in
+4,Kenya,country,has worked in
+4,Mexico,country,has worked in
+4,Nepal,country,has worked in
+4,Tanzania,country,has worked in
+4,Uganda,country,has worked in
+5,Tanzania,country,has worked in
+5,Sub-Saharan Africa,region,has worked in
+7,United States,country,has worked in
+8,Uganda,country,has worked in
+9,India,country,has worked in
+11,Uganda,country,has worked in
+12,Malawi,country,has worked in
+12,Tanzania,country,has worked in
+12,United States,country,has worked in
+13,South Asia,region,has worked in
+13,Sub-Saharan Africa,region,has worked in
+14,Ethiopia,country,has worked in
+14,Syria,country,has worked in
+16,Mexico,country,has worked in
+17,Latin America and the Caribbean,region,has worked in
+17,Sub-Saharan Africa,region,has worked in
+17,South Africa,country,has worked in
+17,Brazil,country,has worked in
+17,Mozambique,country,has worked in
+17,Cote d'Ivoire,country,has worked in
+17,Dominican Republic,country,has worked in
+17,Tanzania,country,has worked in
+17,Kenya,country,has worked in
+18,Switzerland,country,has worked in
+18,United States,country,has worked in
+20,Nepal,country,has worked in
+20,India,country,has worked in
+20,Mexico,country,has worked in
+20,Rural United States,region,has worked in
+21,Tanzania,country,has worked in
+24,Uganda,country,has worked in
+24,South Africa,country,has worked in
+24,Zambia,country,has worked in
+24,Nigeria,country,has worked in
+24,Namibia,country,has worked in
+24,Burkina Faso,country,has worked in
+24,Swaziland,country,has worked in
+24,Tanzania,country,has worked in
+27,China,country,has worked in
+27,Peru,country,has worked in
+29,China,country,has worked in
+29,Kenya,country,has worked in
+30,Botswana,country,has worked in
+30,Brazil,country,has worked in
+30,China,country,has worked in
+30,Haiti,country,has worked in
+30,India,country,has worked in
+30,Cote d'Ivoire,country,has worked in
+30,Kenya,country,has worked in
+30,Malawi,country,has worked in
+30,South Africa,country,has worked in
+30,Zimbabwe,country,has worked in
+32,Zimbabwe,country,has worked in
+32,Uganda,country,has worked in
+32,United States,country,has worked in
+33,United States,country,has worked in
+37,India,country,has worked in
+38,Latin America and the Caribbean,region,has worked in
+38,Sub-Saharan Africa,region,has worked in
+38,California,region,has worked in
+38,Rural United States,region,has worked in
+38,East Asia,region,has worked in
+39,South Africa,country,has worked in
+39,Kenya,country,has worked in
+40,Liberia,country,has worked in
+40,Uganda,country,has worked in
+40,United States,country,has worked in
+41,Sub-Saharan Africa,region,has worked in
+43,United States,country,has worked in
+44,Brazil,country,has worked in
+44,Ethiopia,country,has worked in
+44,Zambia,country,has worked in
+44,California,region,has worked in
+45,Panama,country,has worked in
+45,Philippines,country,has worked in
+45,Tanzania,country,has worked in
+45,Zimbabwe,country,has worked in
+46,Uganda,country,has worked in
+47,Ghana,country,has worked in
+47,Kenya,country,has worked in
+48,Tanzania,country,has worked in
+48,Uganda,country,has worked in
+49,Sub-Saharan Africa,region,has worked in
+49,Tanzania,country,has worked in
+50,Nepal,country,has worked in
+50,Tanzania,country,has worked in
+50,United States,country,has worked in
+51,Mozambique,country,has worked in
+51,Tanzania,country,has worked in
+52,Kenya,country,has worked in
+53,Zambia,country,has worked in
+53,Swaziland,country,has worked in
+55,Japan,country,has worked in
+56,Mexico,country,has worked in
+57,Madagascar,country,has worked in
+58,Mozambique,country,has worked in
+58,Tanzania,country,has worked in
+58,Zambia,country,has worked in
+58,Zimbabwe,country,has worked in
+59,Latin America and the Caribbean,region,has worked in
+59,Middle East and North Africa,region,has worked in
+59,Sub-Saharan Africa,region,has worked in
+59,Vietnam,country,has worked in
+59,Uzbekistan,country,has worked in
+59,Zimbabwe,country,has worked in
+59,Ukraine,country,has worked in
+59,Western Pacific,region,has worked in
+59,United States,country,has worked in
+59,Syria,country,has worked in
+60,Mexico,country,has worked in
+60,Uganda,country,has worked in
+62,Sub-Saharan Africa,region,has worked in
+64,Brazil,country,has worked in
+64,China,country,has worked in
+64,"Congo, Democratic Republic of the",country,has worked in
+64,"Congo, Republic of the",country,has worked in
+64,Ghana,country,has worked in
+64,India,country,has worked in
+64,Kenya,country,has worked in
+64,Nepal,country,has worked in
+64,Uganda,country,has worked in
+64,United States,country,has worked in
+65,Afghanistan,country,has worked in
+69,China,country,has worked in
+69,Nepal,country,has worked in
+69,Uganda,country,has worked in
+69,United States,country,has worked in
+70,Ethiopia,country,has worked in
+70,India,country,has worked in
+72,Mexico,country,has worked in
+73,Uganda,country,has worked in
+73,Bulgaria,country,has worked in
+73,China,country,has worked in
+73,India,country,has worked in
+73,Iran,country,has worked in
+73,Sub-Saharan Africa,region,has worked in
+73,Turkey,country,has worked in
+73,Vietnam,country,has worked in
+73,Cote d'Ivoire,country,has worked in
+73,Madagascar,country,has worked in
+78,Zimbabwe,country,has worked in
+78,Uganda,country,has worked in
+78,Kenya,country,has worked in
+78,Latin America and the Caribbean,region,has worked in
+78,United States,country,has worked in
+78,Virgin Islands,country,has worked in
+79,Mexico,country,has worked in
+79,United States,country,has worked in
+79,California,region,has worked in
+79,Europe and Central Asia,region,has worked in
+79,Guatemala,country,has worked in
+81,Marshall Islands,country,has worked in
+81,Uganda,country,has worked in
+81,United States,country,has worked in
+81,Vietnam,country,has worked in
+82,India,country,has worked in
+82,Ghana,country,has worked in
+82,Kenya,country,has worked in
+82,Mexico,country,has worked in
+82,Philippines,country,has worked in
+82,South Africa,country,has worked in
+82,Uganda,country,has worked in
+82,Zambia,country,has worked in
+84,Nepal,country,has worked in
+84,Uganda,country,has worked in
+85,Zimbabwe,country,has worked in
+86,Tanzania,country,has worked in
+87,Iran,country,has worked in
+88,Thailand,country,has worked in
+88,Argentina,country,has worked in
+88,Brazil,country,has worked in
+88,Cambodia,country,has worked in
+88,Cuba,country,has worked in
+88,Dominican Republic,country,has worked in
+88,Greece,country,has worked in
+88,Turkey,country,has worked in
+88,South Africa,country,has worked in
+92,Sub-Saharan Africa,region,has worked in
+92,Botswana,country,has worked in
+92,Namibia,country,has worked in
+92,Tanzania,country,has worked in
+93,South Asia,region,has worked in
+93,China,country,has worked in
+93,Europe and Central Asia,region,has worked in
+93,Latin America and the Caribbean,region,has worked in
+93,Western Pacific,region,has worked in
+95,California,region,has worked in
+96,United States,country,has worked in
+97,United States,country,has worked in
+97,Sub-Saharan Africa,region,has worked in
+97,Botswana,country,has worked in
+97,California,region,has worked in
+98,Ethiopia,country,has worked in
+98,India,country,has worked in
+98,Kenya,country,has worked in
+98,Malawi,country,has worked in
+98,Mexico,country,has worked in
+98,Nigeria,country,has worked in
+98,Uganda,country,has worked in
+100,Bangladesh,country,has worked in
+100,Bhutan,country,has worked in
+100,India,country,has worked in
+100,Malawi,country,has worked in
+100,Nepal,country,has worked in
+100,South Africa,country,has worked in
+100,Uganda,country,has worked in
+103,Latin America and the Caribbean,region,has worked in
+103,Argentina,country,has worked in
+103,Bolivia,country,has worked in
+103,Brazil,country,has worked in
+103,Chile,country,has worked in
+103,Colombia,country,has worked in
+103,Costa Rica,country,has worked in
+103,Mexico,country,has worked in
+103,Uruguay,country,has worked in
+103,Venezuela,country,has worked in
+104,Mozambique,country,has worked in
+104,United States,country,has worked in
+106,Japan,country,has worked in
+108,India,country,has worked in
+108,Nepal,country,has worked in
+110,United States,country,has worked in
+111,California,region,has worked in
+111,Latin America and the Caribbean,region,has worked in
+111,Rural United States,region,has worked in
+113,Honduras,country,has worked in
+115,Uganda,country,has worked in
+115,Jamaica,country,has worked in
+118,Peru,country,has worked in
+119,Malawi,country,has worked in
+119,Uganda,country,has worked in
+119,United States,country,has worked in
+120,Mexico,country,has worked in
+121,Argentina,country,has worked in
+121,Mexico,country,has worked in
+121,United States,country,has worked in
+122,Argentina,country,has worked in
+122,Brazil,country,has worked in
+122,China,country,has worked in
+122,France,country,has worked in
+122,Honduras,country,has worked in
+122,Mexico,country,has worked in
+122,South Africa,country,has worked in
+122,United States,country,has worked in
+123,Mexico,country,has worked in
+126,Ethiopia,country,has worked in
+132,Kenya,country,has worked in
+132,Mozambique,country,has worked in
+132,Tanzania,country,has worked in
+132,Uganda,country,has worked in
+132,United States,country,has worked in
+133,United States,country,has worked in
+134,United States,country,has worked in
+134,Mexico,country,has worked in
+134,Angola,country,has worked in
+134,Israel,country,has worked in
+134,Singapore,country,has worked in
+135,Rwanda,country,has worked in
+135,Uganda,country,has worked in
+135,Kenya,country,has worked in
+135,India,country,has worked in
+135,Guatemala,country,has worked in
+135,Rural United States,region,has worked in
+135,Nepal,country,has worked in
+135,Indonesia,country,has worked in
+135,Malawi,country,has worked in
+135,Madagascar,country,has worked in
+136,Uganda,country,has worked in
+136,Tanzania,country,has worked in
+137,East Asia,region,has worked in
+137,Europe and Central Asia,region,has worked in
+137,Latin America and the Caribbean,region,has worked in
+137,Middle East and North Africa,region,has worked in
+137,South Asia,region,has worked in
+137,Western Pacific,region,has worked in
+137,Sub-Saharan Africa,region,has worked in
+137,California,region,has worked in
+137,United States,country,has worked in
+137,United Kingdom,country,has worked in
+140,California,region,has worked in
+140,Sub-Saharan Africa,region,has worked in
+140,South Asia,region,has worked in
+140,Mali,country,has worked in
+140,Tanzania,country,has worked in
+140,Zambia,country,has worked in
+140,Burma,country,has worked in
+140,Cambodia,country,has worked in
+143,Brazil,country,has worked in
+143,China,country,has worked in
+143,Namibia,country,has worked in
+144,Latin America and the Caribbean,region,has worked in
+144,Sub-Saharan Africa,region,has worked in
+144,Brazil,country,has worked in
+144,China,country,has worked in
+144,Thailand,country,has worked in
+144,India,country,has worked in
+144,Uganda,country,has worked in
+144,Tanzania,country,has worked in
+144,United States,country,has worked in
+145,Argentina,country,has worked in
+145,Mexico,country,has worked in
+145,United States,country,has worked in
+146,United States,country,has worked in
+146,Europe and Central Asia,region,has worked in
+146,Latin America and the Caribbean,region,has worked in
+146,Middle East and North Africa,region,has worked in
+146,Sub-Saharan Africa,region,has worked in
+146,South Asia,region,has worked in
+147,Latin America and the Caribbean,region,has worked in
+147,Middle East and North Africa,region,has worked in
+147,Sub-Saharan Africa,region,has worked in
+147,South Asia,region,has worked in
+147,Tanzania,country,has worked in
+147,Uganda,country,has worked in
+147,Vietnam,country,has worked in
+147,China,country,has worked in
+147,India,country,has worked in
+147,Malawi,country,has worked in
+148,South Africa,country,has worked in
+148,Peru,country,has worked in
+150,Sub-Saharan Africa,region,has worked in
+153,Brazil,country,has worked in
+156,Uganda,country,has worked in
+156,Tanzania,country,has worked in
+156,Sub-Saharan Africa,region,has worked in
+160,California,region,has worked in
+160,United States,country,has worked in
+163,Uganda,country,has worked in
+163,Brazil,country,has worked in
+164,Peru,country,has worked in
+165,California,region,has worked in
+165,Latin America and the Caribbean,region,has worked in
+166,Malawi,country,has worked in
+167,Uganda,country,has worked in
+167,Sub-Saharan Africa,region,has worked in
+168,Tanzania,country,has worked in
+168,United States,country,has worked in
+169,Vietnam,country,has worked in
+170,California,region,has worked in
+171,Guatemala,country,has worked in
+171,India,country,has worked in
+171,Peru,country,has worked in
+171,Rwanda,country,has worked in
+172,Sub-Saharan Africa,region,has worked in
+173,India,country,has worked in
+173,United States,country,has worked in
+173,California,region,has worked in
+174,Laos,country,has worked in
+174,Ghana,country,has worked in
+174,Haiti,country,has worked in
+177,Ecuador,country,has worked in
+178,Australia,country,has worked in
+178,Jamaica,country,has worked in
+178,Mexico,country,has worked in
+178,Namibia,country,has worked in
+178,Tanzania,country,has worked in
+178,United States,country,has worked in
+181,Uganda,country,has worked in
+181,Brazil,country,has worked in
+181,California,region,has worked in
+184,Iran,country,has worked in
+185,China,country,has worked in
+185,Nigeria,country,has worked in
+185,Uganda,country,has worked in
+186,Kenya,country,has worked in
+186,Uganda,country,has worked in
+187,Vietnam,country,has worked in
+187,South Asia,region,has worked in
+189,Japan,country,has worked in
+190,Bangladesh,country,has worked in
+190,Bolivia,country,has worked in
+190,Brazil,country,has worked in
+190,Cameroon,country,has worked in
+190,Japan,country,has worked in
+190,Malaysia,country,has worked in
+190,Nepal,country,has worked in
+190,Peru,country,has worked in
+190,United States,country,has worked in
+192,United States,country,has worked in
+193,Latin America and the Caribbean,region,has worked in
+193,Ethiopia,country,has worked in
+193,Kenya,country,has worked in
+193,Mexico,country,has worked in
+193,Rwanda,country,has worked in
+193,Tanzania,country,has worked in
+193,Uganda,country,has worked in
+193,Zimbabwe,country,has worked in
+194,Sweden,country,has worked in
+195,Latin America and the Caribbean,region,has worked in
+195,Sub-Saharan Africa,region,has worked in
+196,Afghanistan,country,has worked in
+196,Nigeria,country,has worked in
+196,Vietnam,country,has worked in
+197,Uganda,country,has worked in
+200,Jamaica,country,has worked in
+200,Ghana,country,has worked in
+200,Kenya,country,has worked in
+200,South Africa,country,has worked in
+203,Philippines,country,has worked in
+204,Uganda,country,has worked in
+205,California,region,has worked in
+206,Afghanistan,country,has worked in
+206,Ethiopia,country,has worked in
+206,Indonesia,country,has worked in
+206,Japan,country,has worked in
+206,Kenya,country,has worked in
+206,Liberia,country,has worked in
+206,Malawi,country,has worked in
+206,Namibia,country,has worked in
+206,Nigeria,country,has worked in
+206,Rwanda,country,has worked in
+207,Uganda,country,has worked in
+208,Indonesia,country,has worked in
+208,Mozambique,country,has worked in
+208,Tanzania,country,has worked in
+208,United States,country,has worked in
+209,Ecuador,country,has worked in
+209,Lesotho,country,has worked in
+211,Uganda,country,has worked in
+212,Rural United States,region,has worked in
+214,Malawi,country,has worked in
+214,United States,country,has worked in
+214,Zambia,country,has worked in
+215,Bolivia,country,has worked in
+215,California,region,has worked in
+215,Tanzania,country,has worked in
+215,Kenya,country,has worked in
+215,Rural United States,region,has worked in
+216,Sub-Saharan Africa,region,has worked in
+216,Kenya,country,has worked in
+216,Malawi,country,has worked in
+216,Mali,country,has worked in
+216,Nigeria,country,has worked in
+216,Philippines,country,has worked in
+216,Tanzania,country,has worked in
+216,Zimbabwe,country,has worked in
+216,Uganda,country,has worked in
+216,Zambia,country,has worked in
+216,Saudi Arabia,country,has worked in
+216,Ethiopia,country,has worked in
+216,California,region,has worked in
+217,Rwanda,country,has worked in
+217,Rural United States,region,has worked in
+217,Uganda,country,has worked in
+218,California,region,has worked in
+219,Brazil,country,has worked in
+219,China,country,has worked in
+219,Haiti,country,has worked in
+219,India,country,has worked in
+219,Indonesia,country,has worked in
+219,Kenya,country,has worked in
+219,Malawi,country,has worked in
+219,Peru,country,has worked in
+219,South Africa,country,has worked in
+219,Thailand,country,has worked in
+220,Vietnam,country,has worked in
+221,Guam,country,has worked in
+221,Mexico,country,has worked in
+221,Lesotho,country,has worked in
+222,Sub-Saharan Africa,region,has worked in
+222,East Asia,region,has worked in
+222,Europe and Central Asia,region,has worked in
+222,Middle East and North Africa,region,has worked in
+222,Latin America and the Caribbean,region,has worked in
+222,South Asia,region,has worked in
+222,Western Pacific,region,has worked in
+223,California,region,has worked in
+224,United States,country,has worked in
+226,Afghanistan,country,has worked in
+226,Iran,country,has worked in
+226,Spain,country,has worked in
+228,China,country,has worked in
+228,Indonesia,country,has worked in
+228,Namibia,country,has worked in
+228,Swaziland,country,has worked in
+228,Tanzania,country,has worked in
+228,Thailand,country,has worked in
+229,Palau,country,has worked in
+229,Burundi,country,has worked in
+233,Tanzania,country,has worked in
+234,Peru,country,has worked in
+235,Botswana,country,has worked in
+235,Uganda,country,has worked in
+235,Sub-Saharan Africa,region,has worked in
+237,Argentina,country,has worked in
+237,Ecuador,country,has worked in
+239,Uganda,country,has worked in
+242,Mali,country,has worked in
+242,Namibia,country,has worked in
+242,Rwanda,country,has worked in
+242,Thailand,country,has worked in
+242,United States,country,has worked in
+242,Vietnam,country,has worked in
+244,Uganda,country,has worked in
+245,Haiti,country,has worked in
+245,Kenya,country,has worked in
+245,Philippines,country,has worked in
+245,South Sudan,country,has worked in
+245,Thailand,country,has worked in
+245,Uganda,country,has worked in
+247,Bangladesh,country,has worked in
+247,Ecuador,country,has worked in
+247,Peru,country,has worked in
+247,Pakistan,country,has worked in
+247,Norway,country,has worked in
+247,United States,country,has worked in
+248,Guinea-Bissau,country,has worked in
+248,Indonesia,country,has worked in
+248,Nepal,country,has worked in
+248,Pakistan,country,has worked in
+248,Uganda,country,has worked in
+249,Brazil,country,has worked in
+249,China,country,has worked in
+249,South Africa,country,has worked in
+250,Northern Mariana Islands,country,has worked in
+250,Zimbabwe,country,has worked in
+250,Rural United States,region,has worked in
+253,Rwanda,country,has worked in
+254,Indonesia,country,has worked in
+255,Sub-Saharan Africa,region,has worked in
+255,Jamaica,country,has worked in
+256,Colombia,country,has worked in
+256,India,country,has worked in
+256,Nepal,country,has worked in
+256,South Africa,country,has worked in
+258,Mexico,country,has worked in
+259,Canada,country,has worked in
+259,United States,country,has worked in
+260,United States,country,has worked in
+261,Dominican Republic,country,has worked in
+261,Egypt,country,has worked in
+262,United States,country,has worked in
+263,East Asia,region,has worked in
+263,Europe and Central Asia,region,has worked in
+263,Latin America and the Caribbean,region,has worked in
+263,Middle East and North Africa,region,has worked in
+263,South Asia,region,has worked in
+263,Western Pacific,region,has worked in
+263,Sub-Saharan Africa,region,has worked in
+263,Afghanistan,country,has worked in
+263,United States,country,has worked in
+263,Japan,country,has worked in
+264,Bolivia,country,has worked in
+264,Ethiopia,country,has worked in
+264,India,country,has worked in
+264,Nicaragua,country,has worked in
+264,Peru,country,has worked in
+265,Uganda,country,has worked in
+266,Kenya,country,has worked in
+266,Uganda,country,has worked in
+266,Sub-Saharan Africa,region,has worked in
+266,South Africa,country,has worked in
+266,Tanzania,country,has worked in
+267,India,country,has worked in
+269,India,country,has worked in
+269,Ghana,country,has worked in
+270,Tanzania,country,has worked in
+270,Kenya,country,has worked in
+271,Guatemala,country,has worked in
+271,Peru,country,has worked in
+273,Zimbabwe,country,has worked in
+275,Bangladesh,country,has worked in
+275,Brazil,country,has worked in
+275,Nigeria,country,has worked in
+275,India,country,has worked in
+275,Malaysia,country,has worked in
+276,Brazil,country,has worked in
+277,Sub-Saharan Africa,region,has worked in
+280,Uganda,country,has worked in
+281,Guatemala,country,has worked in
+282,East Asia,region,has worked in
+282,Europe and Central Asia,region,has worked in
+282,Latin America and the Caribbean,region,has worked in
+282,Middle East and North Africa,region,has worked in
+282,South Asia,region,has worked in
+282,Western Pacific,region,has worked in
+282,Sub-Saharan Africa,region,has worked in
+283,California,region,has worked in
+283,Egypt,country,has worked in
+283,Ghana,country,has worked in
+283,Guinea,country,has worked in
+283,Kenya,country,has worked in
+283,Nigeria,country,has worked in
+283,Uganda,country,has worked in
+283,Zambia,country,has worked in
+283,Zimbabwe,country,has worked in
+283,India,country,has worked in
+284,Sub-Saharan Africa,region,has worked in
+284,Kenya,country,has worked in
+284,South Africa,country,has worked in
+284,Nigeria,country,has worked in
+284,Zambia,country,has worked in
+284,Mali,country,has worked in
+284,Tanzania,country,has worked in
+286,Uganda,country,has worked in
+286,Colombia,country,has worked in
+286,Zambia,country,has worked in
+287,Haiti,country,has worked in
+288,Uganda,country,has worked in
+290,Kenya,country,has worked in
+291,Kenya,country,has worked in
+291,Uganda,country,has worked in
+292,Mozambique,country,has worked in
+294,Uganda,country,has worked in
+294,Brazil,country,has worked in
+296,Rural United States,region,has worked in
+296,California,region,has worked in
+296,Sub-Saharan Africa,region,has worked in
+296,Uganda,country,has worked in
+297,United States,country,has worked in
+297,Mexico,country,has worked in
+298,United States,country,has worked in
+299,California,region,has worked in
+300,California,region,has worked in
+300,Uganda,country,has worked in
+301,United States,country,has worked in
+302,California,region,has worked in
+302,Rural United States,region,has worked in
+302,Latin America and the Caribbean,region,has worked in
+302,Sub-Saharan Africa,region,has worked in
+302,Nigeria,country,has worked in
+304,California,region,has worked in
+305,Latin America and the Caribbean,region,has worked in
+305,Kenya,country,has worked in
+305,Malawi,country,has worked in
+305,Mozambique,country,has worked in
+305,Namibia,country,has worked in
+305,Rwanda,country,has worked in
+305,Sub-Saharan Africa,region,has worked in
+305,Tanzania,country,has worked in
+305,Uganda,country,has worked in
+305,Vietnam,country,has worked in
+307,South Africa,country,has worked in
+309,Uganda,country,has worked in
+309,Kenya,country,has worked in
+310,Indonesia,country,has worked in
+312,Sub-Saharan Africa,region,has worked in
+312,Middle East and North Africa,region,has worked in
+312,Northern Mariana Islands,country,has worked in
+314,California,region,has worked in
+314,Latin America and the Caribbean,region,has worked in
+314,Sub-Saharan Africa,region,has worked in
+315,Albania,country,has worked in
+315,Kenya,country,has worked in
+315,Seychelles,country,has worked in
+315,South Sudan,country,has worked in
+315,Thailand,country,has worked in
+318,Mozambique,country,has worked in
+318,Zambia,country,has worked in
+319,California,region,has worked in
+319,Rural United States,region,has worked in
+320,Thailand,country,has worked in
+321,South Africa,country,has worked in
+321,Kenya,country,has worked in
+321,Afghanistan,country,has worked in
+322,California,region,has worked in
+323,Mexico,country,has worked in
+324,California,region,has worked in
+324,Uganda,country,has worked in
+324,Philippines,country,has worked in
+326,United States,country,has worked in
+326,Uganda,country,has worked in
+326,Kenya,country,has worked in
+326,Ghana,country,has worked in
+327,Cambodia,country,has worked in
+327,Haiti,country,has worked in
+327,Laos,country,has worked in
+327,Malawi,country,has worked in
+327,Namibia,country,has worked in
+327,Nigeria,country,has worked in
+327,Papua New Guinea,country,has worked in
+327,Thailand,country,has worked in
+327,Uganda,country,has worked in
+327,Vietnam,country,has worked in
+328,California,region,has worked in
+328,Latin America and the Caribbean,region,has worked in
+328,Sub-Saharan Africa,region,has worked in
+330,Ghana,country,has worked in
+330,Zambia,country,has worked in
+331,Trinidad and Tobago,country,has worked in
+332,Kenya,country,has worked in
+332,Tanzania,country,has worked in
+332,Zimbabwe,country,has worked in
+333,Israel,country,has worked in
+333,United States,country,has worked in
+335,Ethiopia,country,has worked in
+336,Czech Republic,country,has worked in
+336,Hungary,country,has worked in
+336,Romania,country,has worked in
+336,Slovakia,country,has worked in
+336,Slovenia,country,has worked in
+337,Tanzania,country,has worked in
+338,Nicaragua,country,has worked in
+338,Philippines,country,has worked in
+340,California,region,has worked in
+340,Japan,country,has worked in
+340,Thailand,country,has worked in
+340,Western Pacific,region,has worked in
+342,Tanzania,country,has worked in
+342,Sub-Saharan Africa,region,has worked in
+342,Malawi,country,has worked in
+342,Latin America and the Caribbean,region,has worked in
+343,Ecuador,country,has worked in
+343,Ethiopia,country,has worked in
+343,Guatemala,country,has worked in
+343,Mexico,country,has worked in
+343,Nepal,country,has worked in
+343,Nicaragua,country,has worked in
+343,Thailand,country,has worked in
+343,Vietnam,country,has worked in
+346,Guatemala,country,has worked in
+346,Latin America and the Caribbean,region,has worked in
+347,Brazil,country,has worked in
+351,Afghanistan,country,has worked in
+354,"Congo, Democratic Republic of the",country,has worked in
+354,Liberia,country,has worked in
+355,Nepal,country,has worked in
+355,Ethiopia,country,has worked in
+356,South Africa,country,has worked in
+356,Uganda,country,has worked in
+357,Tanzania,country,has worked in
+358,Peru,country,has worked in
+358,Uganda,country,has worked in
+358,United States,country,has worked in
+359,United States,country,has worked in
+360,Uganda,country,has worked in
+360,United States,country,has worked in
+360,Mexico,country,has worked in
+362,Cote d'Ivoire,country,has worked in
+362,Mali,country,has worked in
+362,Zambia,country,has worked in
+364,Uganda,country,has worked in
+364,Tanzania,country,has worked in
+364,Namibia,country,has worked in
+366,Botswana,country,has worked in
+366,China,country,has worked in
+366,Egypt,country,has worked in
+366,Indonesia,country,has worked in
+366,Kenya,country,has worked in
+366,Mozambique,country,has worked in
+366,Romania,country,has worked in
+366,Rwanda,country,has worked in
+366,South Africa,country,has worked in
+366,Zambia,country,has worked in
+368,Kenya,country,has worked in
+368,Uganda,country,has worked in
+368,Sub-Saharan Africa,region,has worked in
+369,Nigeria,country,has worked in
+369,Uganda,country,has worked in
+369,United States,country,has worked in
+369,Niger,country,has worked in
+369,California,region,has worked in
+369,Ghana,country,has worked in
+370,Sub-Saharan Africa,region,has worked in
+371,Zimbabwe,country,has worked in
+374,Kenya,country,has worked in
+375,South Asia,region,has worked in
+375,India,country,has worked in
+375,Ethiopia,country,has worked in
+375,Malawi,country,has worked in
+375,Mozambique,country,has worked in
+375,Tanzania,country,has worked in
+375,Burkina Faso,country,has worked in
+375,Cameroon,country,has worked in
+375,Rwanda,country,has worked in
+375,Uganda,country,has worked in
+376,Uganda,country,has worked in
+376,Sub-Saharan Africa,region,has worked in
+377,California,region,has worked in
+377,Sub-Saharan Africa,region,has worked in
+378,Brazil,country,has worked in
+381,Nicaragua,country,has worked in
+382,California,region,has worked in
+382,Sub-Saharan Africa,region,has worked in
+382,Ethiopia,country,has worked in
+382,Kenya,country,has worked in
+382,Uganda,country,has worked in
+382,Sierra Leone,country,has worked in
+382,Ghana,country,has worked in
+382,Guinea,country,has worked in
+383,Bangladesh,country,has worked in
+383,Egypt,country,has worked in
+383,Ethiopia,country,has worked in
+383,Ghana,country,has worked in
+383,India,country,has worked in
+383,Kenya,country,has worked in
+383,Mexico,country,has worked in
+383,Mozambique,country,has worked in
+383,Nepal,country,has worked in
+383,Pakistan,country,has worked in
+385,Botswana,country,has worked in
+387,Ethiopia,country,has worked in
+387,Kenya,country,has worked in
+387,United States,country,has worked in
+388,Vietnam,country,has worked in
+388,Brazil,country,has worked in
+388,China,country,has worked in
+388,Kenya,country,has worked in
+388,Peru,country,has worked in
+388,South Africa,country,has worked in
+388,Uganda,country,has worked in
+388,United States,country,has worked in
+389,Sierra Leone,country,has worked in
+390,Laos,country,has worked in
+390,Thailand,country,has worked in
+390,Vietnam,country,has worked in
+390,Zambia,country,has worked in
+391,Vietnam,country,has worked in
+391,California,region,has worked in
+392,South Africa,country,has worked in
+393,Ethiopia,country,has worked in
+393,Sub-Saharan Africa,region,has worked in
+393,California,region,has worked in
+393,Liberia,country,has worked in
+393,India,country,has worked in
+394,Tanzania,country,has worked in
+394,Sub-Saharan Africa,region,has worked in
+395,Sub-Saharan Africa,region,has worked in
+395,Tanzania,country,has worked in
+395,Uganda,country,has worked in
+396,Sub-Saharan Africa,region,has worked in
+396,East Asia,region,has worked in
+396,Europe and Central Asia,region,has worked in
+396,Middle East and North Africa,region,has worked in
+396,Latin America and the Caribbean,region,has worked in
+396,South Asia,region,has worked in
+398,Sub-Saharan Africa,region,has worked in
+401,Egypt,country,has worked in
+401,Ethiopia,country,has worked in
+401,"Gambia, The",country,has worked in
+401,India,country,has worked in
+401,Niger,country,has worked in
+401,Tanzania,country,has worked in
+401,United Kingdom,country,has worked in
+401,United States,country,has worked in
+402,China,country,has worked in
+403,California,region,has worked in
+405,Uganda,country,has worked in
+406,Mozambique,country,has worked in
+410,Australia,country,has worked in
+410,Ethiopia,country,has worked in
+410,India,country,has worked in
+410,Mexico,country,has worked in
+410,Seychelles,country,has worked in
+410,United Kingdom,country,has worked in
+410,United States,country,has worked in
+411,India,country,has worked in
+411,Rwanda,country,has worked in
+411,Vietnam,country,has worked in
+414,Rwanda,country,has worked in
+416,United States,country,has worked in
+417,Guyana,country,has worked in
+418,Uganda,country,has worked in
+421,United States,country,has worked in
+422,Uganda,country,has worked in
+423,Sub-Saharan Africa,region,has worked in
+423,Ghana,country,has worked in
+423,Zambia,country,has worked in
+423,India,country,has worked in
+423,Kenya,country,has worked in
+423,South Asia,region,has worked in
+423,Latin America and the Caribbean,region,has worked in
+424,Rural United States,region,has worked in
+424,California,region,has worked in
+424,India,country,has worked in
+426,Uganda,country,has worked in
+427,United States,country,has worked in
+428,Guatemala,country,has worked in
+429,Uganda,country,has worked in
+429,Kenya,country,has worked in
+429,Burkina Faso,country,has worked in
+429,South Africa,country,has worked in
+429,India,country,has worked in
+429,United Kingdom,country,has worked in
+429,"Gambia, The",country,has worked in
+430,Burkina Faso,country,has worked in
+430,Niger,country,has worked in
+432,Mozambique,country,has worked in
+432,Kenya,country,has worked in
+434,California,region,has worked in
+434,Nepal,country,has worked in
+435,Latin America and the Caribbean,region,has worked in
+435,United States,country,has worked in
+435,South Asia,region,has worked in
+436,Uganda,country,has worked in
+437,Australia,country,has worked in
+437,South Asia,region,has worked in
+437,Brazil,country,has worked in
+437,Burkina Faso,country,has worked in
+437,India,country,has worked in
+437,Kenya,country,has worked in
+437,Sub-Saharan Africa,region,has worked in
+437,Uganda,country,has worked in
+437,United States,country,has worked in
+437,Senegal,country,has worked in
+438,India,country,has worked in
+439,Thailand,country,has worked in
+439,Vietnam,country,has worked in
+440,Tanzania,country,has worked in
+441,California,region,has worked in
+443,Tanzania,country,has worked in
+443,Sub-Saharan Africa,region,has worked in
+445,Brazil,country,has worked in
+445,Haiti,country,has worked in
 446,Kenya,country,based in
 447,Tanzania,country,based in
 448,Uganda,country,based in

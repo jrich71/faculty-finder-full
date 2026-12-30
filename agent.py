@@ -200,8 +200,8 @@ Finding things
 
 The database (about 440 UCSF people and 31 global partners, with interests and countries)
 - For numbers from the database, run SQL: never estimate them. Call list_tables and describe_table before your first query.
-- Count people with COUNT(DISTINCT person_id): one person can have several rows. "Works in" is only for UCSF people;
-  partners are "based in" a country. If two things tie for first place, name both.
+- Count people with COUNT(DISTINCT person_id): one person can have several rows. "Has worked in" is only for UCSF people;
+  partners are "based in" a country. The data has no dates, so say people "have worked in" a place, never "work in". If two things tie for first place, name both.
 - To look for people by topic or country, use find_experts. These are short bios with no grants or publications.
 - For a fact from the database, write "database" as its source.
 

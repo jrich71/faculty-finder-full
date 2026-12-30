@@ -110,13 +110,13 @@
   {
     "id": "q19",
     "source": "docs+sql",
-    "question": "Which countries does the Unitaid TB and hepatitis C call name as having particular potential, and how many of our UCSF people interested in tuberculosis work in at least one of them?",
+    "question": "Which countries does the Unitaid TB and hepatitis C call name as having particular potential, and how many of our UCSF people interested in tuberculosis have worked in at least one of them?",
     "expected": "Nigeria, South Africa, Kenya, Ethiopia, Brazil, Bangladesh, Pakistan and India (document: unitaid-tb-hcv-call); 12 people (database). Hard: counting rows gives 24"
   },
   {
     "id": "q20",
     "source": "video+sql",
-    "question": "According to Patience Afulani's talk, in which two countries will the CPIPE trial run, and how many of our UCSF people interested in maternal health work in either?",
-    "expected": "Kenya and Ghana (talk: https://youtu.be/o-nRY_yMhy4?t=1937, 32:17); 13 people (database). Hard: 4 people work in both, so adding the two countries gives 17"
+    "question": "According to Patience Afulani's talk, in which two countries will the CPIPE trial run, and how many of our UCSF people interested in maternal health have worked in either?",
+    "expected": "Kenya and Ghana (talk: https://youtu.be/o-nRY_yMhy4?t=1937, 32:17); 13 people (database). Hard: 4 people have worked in both, so adding the two countries gives 17"
   }
 ]

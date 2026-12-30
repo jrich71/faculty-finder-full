@@ -25,7 +25,7 @@ Three linked tables, joined on `person_id`:
 |---|---|
 | `people` | Person: name, title, department, role, organization, bio, profile link |
 | `interests` | Interest a person lists |
-| `countries` | Place linked to a person: a country or region they work in or are based in |
+| `countries` | Place linked to a person: a country or region they have worked in (UCSF people) or are based in (partners) |
 
 - **Read-only:** the agent reaches it through a separate server, `sql_server.py`, that refuses any change to the data.
 - **The query is shown:** code, not the model, adds the SQL that ran to the answer.
@@ -74,10 +74,15 @@ Two expected answers were corrected on Dec 30, 2026, after the fifth run was mar
 
 The questions themselves did not change, and neither did the other 12 from Part A.
 
+In Part B, questions 19 and 20 were reworded on Dec 30, 2026, after run-20261230-1526 was marked. They asked who
+"work in" a country, but the data does not say whether the work is current, so they now ask who "have worked in" it.
+The expected numbers did not change.
+
 ## Known limits
 
 - Only 8 UCSF researchers have profiles with grants or publications here. They tend to score higher than people with short bios.
 - The database holds what profiles and bios list. Someone may have an interest or have worked somewhere without listing it.
+- The places have no dates, so the database can't say whether someone works there now. Answers say "have worked in".
 - Captions are automatic, so names and terms in talk quotes can be misspelled.
 - A score measures the evidence found, not the quality of the researcher.
 - Asked about one organization, it can answer with facts about its country instead. Check the source.

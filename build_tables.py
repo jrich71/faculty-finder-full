@@ -4,7 +4,7 @@
 
 people      one row per person: UCSF people from the IGHS directory, IGHS global affiliates, and one planted test row
 interests   one row per person and interest (UCSF people only: the partner list gives no interests)
-countries   one row per person and place. kind = country or region. link = works in (UCSF) or based in (partners)
+countries   one row per person and place. kind = country or region. link = has worked in (UCSF) or based in (partners)
 Needs openpyxl, only for this script: pip install openpyxl
 """
 
@@ -44,7 +44,7 @@ core = {plain(d["Full Name"]) for d in directory if d["Faculty Type"] == "Core F
 people, interests, countries = [], [], []
 
 
-def add(name, title, department, school, role, organization, bio, url, likes=(), places=(), link="works in"):
+def add(name, title, department, school, role, organization, bio, url, likes=(), places=(), link="has worked in"):
     n = len(people) + 1
     people.append([n, clean(name), clean(title), clean(department), clean(school), role, organization, clean(bio), clean(url)])
     interests.extend([n, i] for i in dict.fromkeys(map(clean, likes)) if i)
