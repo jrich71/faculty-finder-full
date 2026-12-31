@@ -118,6 +118,10 @@ specific call.
 - **Acronyms and full names:** treat them as the same term when searching bios and other free text, such as "TB" and
   "tuberculosis", or "HIV" and "human immunodeficiency virus". Interests are not affected: they come from a fixed list
   of 45 terms, with one term for each topic.
+- **Links between UCSF people and global partners:** the database does not record who has worked with whom, so the agent
+  can only match them through a shared country or topic. This is mainly a data management problem: the ties have to be
+  collected and kept up to date, for example from partner bios, joint publications and shared grants. The agent could
+  then tell an existing collaboration from a new one.
 
 ## Known limits
 - The profile data has short, cut-off bios and no grants or publications. Full profiles are saved for
