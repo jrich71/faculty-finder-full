@@ -320,9 +320,9 @@ async def ask_model(question: str, model: str) -> dict:
             raise RuntimeError("the model returned no answer")
         answer = show_queries(answer, steps)
         status, reason = check_status(answer, steps, question)
-        # One chance to fix what the code found, and one more only if it still has not searched the web when it must.
+        # One chance to fix what the code found, and one more only if it still has not searched the web, or used what it found, when it must.
         # The code checks each new answer from scratch.
-        if status == "done" or attempt == 3 or (attempt == 2 and "call search_web" not in reason):
+        if status == "done" or attempt == 3 or (attempt == 2 and not re.search("call search_web|read the web results again", reason)):
             break
         text = (f"A check of your answer found: {reason}. Fix what you can, searching again if needed, then write the whole "
                 f"answer to the original question again, without mentioning this check. If something truly is not there, "

@@ -262,12 +262,13 @@ def score_team(requirements: list[str], matches: list[Match]) -> str:
 
 
 # What the agent says when it did not find something. The instruction asks for "Not found:".
-MISSING = re.compile(r"not found:|(?:could not|couldn't|cannot|can't|can not|unable to|did not|didn't) "
+MISSING = re.compile(r"\bnot (?:been )?found\b|(?:could not|couldn't|cannot|can't|can not|unable to|did not|didn't) "
                      r"(?:find|predict|confirm|determine|verify|say who|return|list)|no (?:published|stated|information|evidence|mention|record) ", re.I)
 
 
 PREDICT = re.compile(r"most likely to|(?:who|which)\b.{0,60}\b(?:will|would|is going to) (?:win|get|be funded)|chances? of (?:winning|being funded)|\bpredict", re.I)
 COULD_LEAD = re.compile(r"\b(?:can|could|may|eligible|allowed)\b.{0,80}\b(?:lead|led|apply|applied)\b", re.I)
+RELATION = re.compile(r"\b(?:links?|linked|ties?|connections?|connected|relationship|partner(?:s|ed|ship)?)\b.{0,40}\b(?:to|with|between)\b", re.I)
 COUNT_PEOPLE = re.compile(r"how many\b.{0,40}\b(?:people|researchers|faculty|affiliates|partners)\b", re.I)
 LEAD = re.compile(r"\blead|eligib", re.I)
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
@@ -308,7 +309,7 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
     if len(errors) + len(empty) >= len(steps):
         return "failed", "every search failed or came back empty"
     problems = []
-    urls = {u.rstrip(".,;:)]}>*_\"'") for u in re.findall(r"https?://[^\s)\]>\"|]+", answer)}
+    urls = {u.rstrip(".,;:)]}>*_\"'") for u in re.findall(r"https?://[^\s)\]>\"|`]+", answer)}
     problems += [f"link not in any result: {u}" for u in urls if u not in body]
     files = set(re.findall(r"\b((?:profile|evah|unitaid|ighs)-[\w.-]*?\w)(?:\.txt)?(?=[^\w.-]|\.?(?:\s|$)|\.txt)", answer))
     made_up = {f for f in re.findall(r"\b((?:profile|evah|unitaid|ighs)-[\w.-]*?\w\.txt)\b", answer) if f not in sources()}
@@ -363,6 +364,9 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
     team = any(s["tool"] == "find_people" for s in steps)          # a gap in a team is about our own people, not the web
     if missing and not team and not PREDICT.search(question) and web_searches(steps) < MIN_WEB:
         problems.append(f"it says something is missing after {web_searches(steps)} web searches, and the rule is at least {MIN_WEB}: call search_web")
+    pages = {u for s in steps if s["tool"] == "search_web" for u in re.findall(r"https?://[^\s)\]>\"\\]+", s["result"])}
+    if missing and not team and RELATION.search(question) and pages and not urls & pages:
+        problems.append("it says something is missing, but uses none of the web pages it found: read the web results again")
     if PREDICT.search(question) and not re.search(r"(?:cannot|can't|not possible to|unable to) (?:be )?(?:predict|say who)", answer, re.I):
         problems.append("the question asks for a prediction, and the answer does not say that is not possible")
     if COULD_LEAD.search(question) and calls_named(question) and not any(
