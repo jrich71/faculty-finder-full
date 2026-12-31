@@ -122,6 +122,10 @@ specific call.
   can only match them through a shared country or topic. This is mainly a data management problem: the ties have to be
   collected and kept up to date, for example from partner bios, joint publications and shared grants. The agent could
   then tell an existing collaboration from a new one.
+- **More, and more current, partner information:** the agent knows global partners only from the short bios we saved. Add
+  more documents and keep them up to date or, better, have the agent read partners' own websites.
+- **Names as well as numbers:** when asked how many people match, also list who they are, since that is what users are
+  more likely to need.
 
 ## Known limits
 - The profile data has short, cut-off bios and no grants or publications. Full profiles are saved for
