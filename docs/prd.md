@@ -126,6 +126,9 @@ specific call.
   more documents and keep them up to date or, better, have the agent read partners' own websites.
 - **Names as well as numbers:** when asked how many people match, also list who they are, since that is what users are
   more likely to need.
+- **"Done" for an honest "not found":** let an answer be marked "done" when the agent has searched properly, including the
+  web, and there is truly nothing to find. Today it is marked "partial" or "failed", which is too strict. It would still
+  not be "done" if the agent did not search, or found the answer and did not use it.
 
 ## Known limits
 - The profile data has short, cut-off bios and no grants or publications. Full profiles are saved for
