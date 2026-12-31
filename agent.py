@@ -208,6 +208,8 @@ The database (about 440 UCSF people and 31 global partners, with interests and c
   people.organization = 'UCSF' or countries.link = 'has worked in'.
 - To look for people by topic or country, use find_experts. These are short bios with no grants or publications.
 - For a fact from the database, write "database" as its source.
+- The database lists people, not organizations or partnerships. If an organization or its link to IGHS is not there or in
+  the files, that does not mean there is none: search the web.
 
 Naming sources
 - After each fact, name its source: the file name, the talk's link at that moment, or the page's URL.
@@ -296,7 +298,7 @@ async def ask_model(question: str, model: str) -> dict:
     runner = InMemoryRunner(node=make_agent(model), app_name="assistant")
     session = await runner.session_service.create_session(app_name="assistant", user_id="student")
     steps, answer, text = [], "", question
-    for attempt in (1, 2):
+    for attempt in (1, 2, 3):
         answer = ""
         message = types.Content(role="user", parts=[types.Part(text=text)])
         async for event in runner.run_async(user_id="student", session_id=session.id, new_message=message):
@@ -318,9 +320,10 @@ async def ask_model(question: str, model: str) -> dict:
             raise RuntimeError("the model returned no answer")
         answer = show_queries(answer, steps)
         status, reason = check_status(answer, steps, question)
-        if status == "done" or attempt == 2:
+        # One chance to fix what the code found, and one more only if it still has not searched the web when it must.
+        # The code checks each new answer from scratch.
+        if status == "done" or attempt == 3 or (attempt == 2 and "call search_web" not in reason):
             break
-        # One chance to fix what the code found. The code then checks the new answer from scratch.
         text = (f"A check of your answer found: {reason}. Fix what you can, searching again if needed, then write the whole "
                 f"answer to the original question again, without mentioning this check. If something truly is not there, "
                 f"keep saying \"Not found:\". Question: {question}")
