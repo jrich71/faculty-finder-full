@@ -171,10 +171,12 @@ def search_web(query: str, tool_context: ToolContext) -> str:
 
 # ---------------------------------------------------------------- Part B (Module 5): SQL over MCP
 
-sql_tools = McpToolset(connection_params=StdioConnectionParams(
-    server_params=StdioServerParameters(command=sys.executable, args=[os.path.join(HERE, "sql_server.py")]),
-    timeout=30,
-))
+def sql_tools():
+    """Each question gets its own connection, so one that finishes does not close it for the others."""
+    return McpToolset(connection_params=StdioConnectionParams(
+        server_params=StdioServerParameters(command=sys.executable, args=[os.path.join(HERE, "sql_server.py")]),
+        timeout=30,
+    ))
 
 
 # ---------------------------------------------------------------- the agent
@@ -202,6 +204,8 @@ The database (about 440 UCSF people and 31 global partners, with interests and c
 - For numbers from the database, run SQL: never estimate them. Call list_tables and describe_table before your first query.
 - Count people with COUNT(DISTINCT person_id): one person can have several rows. "Has worked in" is only for UCSF people;
   partners are "based in" a country. The data has no dates, so say people "have worked in" a place, never "work in". If two things tie for first place, name both.
+- The people and countries tables also hold global partners. When asked about UCSF people, leave partners out: filter on
+  people.organization = 'UCSF' or countries.link = 'has worked in'.
 - To look for people by topic or country, use find_experts. These are short bios with no grants or publications.
 - For a fact from the database, write "database" as its source.
 
@@ -259,7 +263,7 @@ def make_agent(model):
         model=load_model(model),
         instruction=INSTRUCTION,
         before_model_callback=slow_down,
-        tools=[search_docs, search_videos, search_web, find_people, score_team, sql_tools],
+        tools=[search_docs, search_videos, search_web, find_people, score_team, sql_tools()],
     )
 
 

@@ -273,6 +273,14 @@ LEAD = re.compile(r"\blead|eligib", re.I)
 ASKS_NUMBER = re.compile(r"how (?:many|much|long|often)|what (?:share|percent|percentage|proportion|number|prevalence|rate)|(?:average|overall) (?:chance|rate|number)", re.I)
 
 
+def counts_partners_too(question, queries):
+    """True if the question is about UCSF people and the last count did not leave out the global partners.
+    The interests table has no partners, so a query that uses it is fine."""
+    counts = [str(s["args"].get("sql", "")) for s in queries if re.search(r"\bcount\s*\(", str(s["args"].get("sql", "")), re.I)]
+    return bool(counts and re.search(r"\bUCSF\b", question) and COUNT_PEOPLE.search(question)
+                and not re.search(r"\binterests\b|'%?UCSF%?'|'has worked in'|\brole\b", counts[-1], re.I))
+
+
 def same_search(query):
     """Two searches count as one if they use the same words in any order."""
     return " ".join(sorted(set(plain(query).split())))
@@ -316,6 +324,8 @@ def check_status(answer: str, steps: list[dict], question: str = "") -> tuple[st
         problems.append("it used the database but does not show the query")
     if COUNT_PEOPLE.search(question) and not queries:
         problems.append("the question asks how many of our people, and no database query was run")
+    if counts_partners_too(question, queries):
+        problems.append("the count includes global partners: count only UCSF people, with people.organization = 'UCSF' or countries.link = 'has worked in'")
     for quote in (q for q in in_quotes if len(q) >= 25):
         pieces = [plain(p) for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote)]
         if any(p and p not in read for p in pieces):
